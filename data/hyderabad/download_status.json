@@ -1,0 +1,118 @@
+{
+  "available": 0,
+  "expected": 14,
+  "failures": [
+    {
+      "station": "Bollaram Industrial Area",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "Central University",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "ECIL Kapra",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "IDA Pashamylaram",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "ICRISAT Patancheru",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "IITH Kandi",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "Kokapet",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "Kompally Municipal Office",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "Nacharam TSIIC IALA",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "New Malakpet",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "Ramachandrapuram",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "Sanathnagar",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "Somajiguda",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "station": "Zoo Park",
+      "errors": [
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden",
+        "HTTP Error 403: Forbidden"
+      ]
+    }
+  ]
+}
