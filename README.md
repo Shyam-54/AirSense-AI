@@ -1,8 +1,8 @@
-# AirSense AI v4 — Hyderabad only
+# AirSense AI  — Hyderabad only
 
 Sense the Air. Predict the Future. Protect Lives.
 
-This version upgrades the v3 portal without importing any Beijing observations, models or datasets. The primary research pipeline uses **Hyderabad reported hourly AQI** from OpenCity's CPCB archive (2017–2023, 14 listed stations). Regional live guidance from Open-Meteo/CAMS is a separate product; it is not measured AQI or a hyperlocal forecast. No observations or model weights are bundled. The build environment could not reach the remote CSV server, so full real-data download/training has not been verified.
+This version upgrades the portal without importing any Beijing observations, models or datasets. The primary research pipeline uses **Hyderabad reported hourly AQI** from OpenCity's CPCB archive (2017–2023, 14 listed stations). Regional live guidance from Open-Meteo/CAMS is a separate product; it is not measured AQI or a hyperlocal forecast. No observations or model weights are bundled. The build environment could not reach the remote CSV server, so full real-data download/training has not been verified.
 
 ## Mac quick start
 
